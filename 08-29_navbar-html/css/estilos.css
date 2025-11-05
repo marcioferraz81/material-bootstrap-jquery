@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(80, 90, 150);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-image: url('../img/browser.png');
+    background-size: cover;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+nav,
+header {
+    text-align: center;
+}
+
+nav,
+header,
+main {
+    padding-top: 1%;
+    margin-bottom: 2%;
+}
+
+nav,
+header,
+main,
+footer {
+    width: 100%;
+    float: left;
+}
+
+nav {
+    background-color: rgba(255, 45, 100, 0.8);
+    border-bottom: 1px solid blue;
+    color: darkkhaki;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header {
+    background-color: #3a1;
+    height: 100px;
+}
+
+main {
+    background-color: #30a9b1;
+}
+
+footer {
+    background-color: brown;
+}
+
+/*comentário*/
+main .caixa {
+    float: left;
+    width: 45.8%;
+    padding: 2%;
+}
+
+#esquerda {
+    border-right: 1px dashed gray;
+}
+
+main .lista {
+    padding: 2%;
+}
+
+#conteudo {
+    float: left;
+    width: 94%;
+    padding: 3%;
+}
+
+main .imagem1 {
+    width: 100px;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula Bootstrap</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+    <!--todo o conteúdo-->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: blueviolet;">
+        <a class="navbar-brand" href="index.html">Logo</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="fotos.html">Fotos</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="contato.html">Contato</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Contato</li>
+            </ol>
+        </nav>
+
+        <div class="row">
+            <div class="col-md-6 col-sm-12">
+                <form action="" id="frmContato" name="frmContato" method="post">
+                    <div class="form-group">
+                        <label for="txtnome">Nome Completo</label>
+                        <input type="text" class="form-control" id="txtnome" placeholder="Seu nome completo"
+                            minlength="3" maxlength="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="txtemail">E-mail</label>
+                        <input type="email" class="form-control" id="txtemail" placeholder="Seu email" maxlength="100"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="txtmsg">Mensagem</label>
+                        <textarea class="form-control" id="txtmsg" rows="3" placeholder="Sua mensagem" required
+                            maxlength="200"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="selectUF">Estado</label>
+                        <select class="form-control" id="selectUF">
+                            <option disabled selected>Escolha um estado</option>
+                            <option value="SP">SP</option>
+                            <option value="RJ">RJ</option>
+                            <option value="MG">MG</option>
+                            <option value="ES">ES</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="datanasc">Data de nascimento</label>
+                        <input type="date" class="form-control" id="datanasc">
+                    </div>
+                    <div class="form-group text-right">
+                        <button type="submit" class="btn btn-primary btn-block">Enviar</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="col-md-6 col-sm-12">
+                <div class="form-group">
+                    <label for="txtvalor1">Valor 1</label>
+                    <input type="number" step="0.5" class="form-control" id="txtvalor1" name="txtvalor1" value>
+                </div>
+                <div class="form-group">
+                    <label for="txtvalor2">Valor 2</label>
+                    <input type="number" step="0.5" class="form-control" id="txtvalor2" name="txtvalor2" value>
+                </div>
+                <div class="form-group">
+                    <button id="calcular" class="btn btn-danger btn-block">Calcular</button>
+                </div>
+
+
+                <div class="alert alert-primary" role="alert">
+                    <p id="txtresultado">Resultado: </p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="js/jquery-3.3.1.slim.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="js/popper.min.js"></script>
+
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+    <script src="js/calculo.js"></script>
+</body>
+
+</html>
